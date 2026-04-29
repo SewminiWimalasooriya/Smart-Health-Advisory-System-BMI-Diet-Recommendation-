@@ -1,0 +1,106 @@
+#content_doc{
+    margin-left: 18rem;
+    margin-top: 2rem;
+}
+
+
+.subhead{
+    color: #05253d;
+    font-size: 30px;
+}
+
+#doctor{
+    width: 250px; /* Adjust the size as needed */
+    height: 250px; /* Adjust the size as needed */
+    border-radius: 50%;
+    object-fit: cover; /* Ensures the image covers the entire element without distortion */
+    border: 2px solid #ccc; /* Optional: Add a border around the circle */
+
+}
+
+.doctor{
+    display: flex;
+    background-color:transparent;
+}
+
+.doctor > div{
+    background-color:transparent;
+    margin:5px ;
+    padding: 10px;
+    font-size: 15px;
+}
+
+.button button{
+    cursor: pointer;
+    margin-left: 0rem;
+    padding: 1.8px;
+    margin-top: 8px;
+    background-color:  #0a4979;
+    color: #ccc;
+    font-size: 13px;
+    border-radius: 5rem;
+    width: 8rem;
+    font-weight: bold;
+    
+}
+.button button:hover{
+    background-color: rgb(175, 8, 8);
+}
+.meet p{
+    font-weight: bolder;
+   
+}
+
+
+.schedule-container {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 900px;
+}
+
+h2 {
+    text-align:left ;
+    color:  #4480ad;
+    font-size: 20px;
+}
+
+.day {
+    margin-bottom: 20px;
+}
+
+.day h3 {
+    color: #333;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.sessions {
+    list-style-type: none;
+    padding: 0;
+}
+
+.session {
+    background-color: #f9f9f9;
+    padding: 10px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+}
+
+.schedule-container{
+    display: flex;
+    background-color:transparent;
+}
+.schedule-container > div {
+    margin:5px ;
+    padding: 10px;
+    width: 30rem;
+}
+.sub_details{
+    background-color:transparent;
+    padding: 5px;
+    border-radius: 8px;
+    width: 800px;
+    text-align: left;
+}

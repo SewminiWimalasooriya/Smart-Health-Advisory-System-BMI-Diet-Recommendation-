@@ -1,0 +1,284 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-bpx;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.user_img {
+  width: 50px;
+  border-radius: 100%;
+  margin-left: 1rem;
+  border: 1px solid #eee;
+}
+
+.user {
+  padding-top: 30pt;
+  display: flex;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+.user p {
+  color: #fff;
+  opacity: 1;
+  margin-left: 1rem;
+}
+
+.sidebar {
+  height: 100%;
+  position: fixed;
+  overflow: auto;
+  top: 0;
+  left: 0;
+  width: 80px;
+  background-color: #002b4c;
+  padding: 0.4rem o.8rem;
+  transition: all 0.5s ease;
+}
+
+.sidebar.active ~ .main-content {
+  left: 250px;
+  width: calc(100% - 250px);
+}
+
+.sidebar.active {
+  width: 250px;
+}
+
+.sidebar #btn {
+  position: absolute;
+  color: #fff;
+  top: 0.4rem;
+  left: 50%;
+  font-size: 1.2rem;
+  line-height: 50px;
+  transform: translateX(-50%);
+  cursor: pointer;
+}
+
+.sidebar.active #btn {
+  left: 90%;
+}
+
+.sidebar .top .logo {
+  display: flex;
+  height: 5px;
+  width: 10px;
+  align-items: center;
+  pointer-events: none;
+  opacity: 0;
+  padding-top: 20pt;
+}
+
+.sidebar.active .top .logo {
+  opacity: 1;
+}
+
+.top .logo {
+  font-size: 2rem;
+  margin-right: 5px;
+}
+
+.bold {
+  font-weight: 600;
+}
+
+.sidebar p {
+  opacity: 0;
+}
+
+.sidebar.active p {
+  opacity: 1;
+}
+
+.sidebar ul li {
+  position: relative;
+  list-style-type: none;
+  height: 50px;
+  width: 90%;
+  margin: 0.8rem auto;
+  line-height: 50px;
+}
+
+.sidebar ul li a {
+  color: #fff;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  border-radius: 0.8rem;
+  padding: 0 10px; /* Added padding property */
+}
+
+.sidebar ul li a:hover {
+  background-color: #fff;
+  color: #12171e;
+}
+
+.sidebar ul li a i {
+  min-width: 50px;
+  text-align: center;
+  height: 50px;
+  border-radius: 12px;
+  line-height: 50px;
+}
+
+.sidebar .nav-item {
+  opacity: 0;
+  display: none;
+}
+
+.sidebar.active .nav-item {
+  opacity: 1;
+  display: inline-block;
+}
+
+.sidebar ul li .tooltip {
+  position: fixed;
+  left: 125px;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0.5rem 0.8rem rgba(0, 0, 0, 0.2);
+  border-radius: 0.6rem;
+  padding: 0.4rem 1.2rem;
+  line-height: 1.5rem;
+  z-index: 20;
+  opacity: 0;
+  display: none;
+}
+
+.sidebar ul li:hover .tooltip {
+  opacity: 1;
+  display: inline;
+}
+
+.sidebar.active ul li .tooltip {
+  display: none;
+}
+
+/* Section Y Styles */
+.section-y {
+  background-color: #fff;
+}
+
+.green2 {
+  text-align: justify;
+  margin-left: 10px;
+}
+
+.green-box {
+  background-color: #00b894;
+  color: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+.green-box h2 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.blue-box-container {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.blue-box {
+  background-color: #002b4c;
+  color: #eee;
+  width: calc(25% - 10px); /* Adjust width as needed */
+  height: 100px; /* Adjust height as needed */
+  margin: 5px;
+}
+
+.gcontainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: #fff; /* White background for the container */
+}
+
+/* Green Box */
+.green-boxx {
+  background-color: #00b894; /* Green background color */
+  color: #fff; /* White text color */
+  padding: 20px;
+  max-width: 40%; /* Adjust the width as needed */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Slight shadow for better visibility */
+}
+
+.green-boxx h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.green-boxx p {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+/* Image Container */
+.image-container {
+  max-width: 70%; /* Adjust the width as needed */
+}
+
+.image-container img {
+  width: 100%;
+  height: 400px;
+  border-radius: 20px; /* Rounded corners for the image */
+}
+
+.quick-data {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between; /* Ensures even distribution */
+  margin: 10px;
+  width: auto;
+  height: auto;
+  /*align-items: center;*/
+}
+
+.data-box {
+  background-color: #002b4c;
+  width: calc(50% - 10px); /* Adjust width based on desired columns */
+  height: 100px; /* Adjust height as needed */
+  margin: 2px;
+  text-align: center;
+  line-height: 100px; /* Center content vertically */
+  justify-content: space-between;
+}
+
+h2 {
+  text-align: center;
+}
+
+p {
+  text-align: center;
+}
+
+.main-content {
+  position: relative;
+  background-color: #eee;
+  min-height: 100vh;
+  top: 0;
+  left: 80px;
+  transition: all 0.5s ease;
+  width: calc(100%-80px);
+  padding: 1rem;
+}
+
+a {
+  color: #eee;
+  text-decoration: none;
+  font-weight: 100;
+}
+
+.ts {
+  padding-top: 40px;
+  text-align: center;
+  font-weight: 100;
+  font-size: 15px;
+}

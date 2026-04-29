@@ -1,0 +1,76 @@
+h1{
+    padding: 20px 15px  25px 0;
+    color:  #05253d;
+    font-size: 2rem;
+}
+
+
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr; ;
+    background-color: transparent;
+    padding: 10px;
+    gap: 20px 30px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+  }
+  
+  .grid-item {
+    background-color: #f9f9f9c0;
+    /* border: 1px solid rgba(0, 0, 0, 0.8); */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.123);
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 30px;
+    text-align: left;
+   
+  }
+  #item1 {
+    grid-row-start: 1;
+    grid-row-end: 3;
+    background-color: #f9f9f9c0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.123);
+    border-radius: 6px;
+    text-align: left;
+  }
+
+  h5{
+    color: #4480ad;
+    margin-left:15px ;
+    
+  }
+
+  section p{
+    font-size: small;
+
+  }
+
+  .human_containt{
+    display: flex;
+    background-color:transparent;
+  }
+ .human_containt> div{
+    background-color:transparent;
+    margin:5px ;
+    padding: 8px;
+    font-size: 15px;
+ }
+
+ .grid-item img{
+    width: 100px; /* Adjust the size as needed */
+    height:100px; /* Adjust the size as needed */
+    border-radius: 50%;
+    object-fit: cover; /* Ensures the image covers the entire element without distortion */
+    border: 2px solid #ccc; /* Optional: Add a border around the circle */
+
+}
+
+
+video{
+    width: 590px; /* Adjust the size as needed */
+    height:450px; /* Adjust the size as needed */
+    border-radius: 5px;
+    object-fit: cover; /* Ensures the image covers the entire element without distortion */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.123); 
+}
